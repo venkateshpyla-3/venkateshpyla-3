@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Venkatesh Pyla 👋
 
-<!--
-**venkateshpyla-3/venkateshpyla-3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Biotechnology @ NIT Warangal | Minor in Applied & Computational Mathematics
 
-Here are some ideas to get you started:
+Interested in Data Science, AI/ML and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+- **Languages:** Python, C++, SQL
+- **Libraries & Frameworks:** NumPy, Pandas, Scikit-learn, XGBoost, FastAPI
+- **Databases:** MySQL, PostgreSQL
+- **Core Concepts:** Data Structures & Algorithms, OOP, Machine Learning, NLP
+- **Tools:** Git, GitHub, VS Code
+
+### Connect
+- [LinkedIn](https://www.linkedin.com/in/venkatesh-pyla-775853283)
+- [Email](mailto:venkateshpyla3@gmail.com)
